@@ -91,16 +91,16 @@ namespace Providus.XpressWallet.Core.Models.Services.Foundations.ExternalXpressW
             public string Currency { get; set; }
 
             [JsonProperty("amount")]
-            public int Amount { get; set; }
+            public decimal Amount { get; set; }
 
             [JsonProperty("metadata")]
             public ExternalMetadata Metadata { get; set; }
 
             [JsonProperty("balance_after")]
-            public double BalanceAfter { get; set; }
+            public decimal BalanceAfter { get; set; }
 
             [JsonProperty("balance_before")]
-            public double BalanceBefore { get; set; }
+            public decimal BalanceBefore { get; set; }
 
             [JsonProperty("reference")]
             public string Reference { get; set; }

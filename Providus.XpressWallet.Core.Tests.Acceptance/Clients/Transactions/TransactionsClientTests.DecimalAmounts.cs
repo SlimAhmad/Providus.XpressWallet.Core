@@ -108,7 +108,8 @@ namespace Providus.XpressWallet.Core.Tests.Acceptance.Clients.Transactions
                 "{\"status\":true,\"transactions\":[{\"id\":\"t-1\",\"category\":\"BANK_TRANSFER\","
                 + "\"currency\":\"NGN\",\"amount\":1500.75,\"balance_before\":200.25,"
                 + "\"balance_after\":1701.00,\"reference\":\"ref-1\",\"type\":\"CREDIT\","
-                + "\"completed\":true}],\"metadata\":{\"page\":1,\"totalRecords\":1,\"totalPages\":1}}";
+                + "\"completed\":true,\"metadata\":{}}],"
+                + "\"metadata\":{\"page\":1,\"totalRecords\":1,\"totalPages\":1}}";
 
             this.wireMockServer.Given(
                 Request.Create()
