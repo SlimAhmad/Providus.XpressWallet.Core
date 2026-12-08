@@ -10,7 +10,7 @@ namespace Providus.XpressWallet.Core.Models.Services.Foundations.ExternalXpressW
     internal class ExternalMerchantBankTransferRequest
     {
         [JsonProperty("amount")]
-        public int Amount { get; set; }
+        public decimal Amount { get; set; }
 
         [JsonProperty("sortCode")]
         public string SortCode { get; set; }

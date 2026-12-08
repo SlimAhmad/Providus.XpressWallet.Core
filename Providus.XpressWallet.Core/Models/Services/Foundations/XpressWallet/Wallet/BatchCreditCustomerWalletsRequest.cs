@@ -20,7 +20,7 @@ namespace Providus.XpressWallet.Core.Models.Services.Foundations.XpressWallet.Wa
         public class Transaction
         {
             [JsonProperty("amount")]
-            public int Amount { get; set; }
+            public decimal Amount { get; set; }
 
             [JsonProperty("customerId")]
             public string CustomerId { get; set; }

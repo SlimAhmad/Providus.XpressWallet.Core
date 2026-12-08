@@ -10,6 +10,6 @@ namespace Providus.XpressWallet.Core.Models.Services.Foundations.XpressWallet.Wa
     public class FundMerchantSandBoxWalletRequest
     {
         [JsonProperty("amount")]
-        public int Amount { get; set; }
+        public decimal Amount { get; set; }
     }
 }
